@@ -46,7 +46,7 @@ In this talk we explain three things:
 ## Sources
 
 <ol class="src-list">
-  <li><span class="src-tag">Paper</span><a href="https://www.cs.fsu.edu/~awang/courses/cop5611_s2017/slow_os.pdf" target="_blank" rel="noopener">Ousterhout, J. (1990). Why Aren't Operating Systems Getting Faster As Fast as Hardware? USENIX Summer Conference.</a></li>
+  <li><span class="src-tag">Paper</span><a href="https://web.stanford.edu/~ouster/cgi-bin/papers/osfaster.pdf" target="_blank" rel="noopener">Ousterhout, J. (1990). Why Aren't Operating Systems Getting Faster As Fast as Hardware? USENIX Summer Conference.</a></li>
   <li><span class="src-tag">Paper</span><a href="https://www.cs.rochester.edu/~kshen/papers/expcs2007.pdf" target="_blank" rel="noopener">Li, C., Ding, C. &amp; Shen, K. (2007). Quantifying the Cost of Context Switch. ACM Workshop on Experimental Computer Science (ExpCS).</a></li>
   <li><span class="src-tag">Book</span><a href="https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf" target="_blank" rel="noopener">Arpaci-Dusseau, R. &amp; Arpaci-Dusseau, A. Operating Systems: Three Easy Pieces, Chapter 6: Limited Direct Execution.</a></li>
   <li><span class="src-tag">Tech doc</span><a href="https://learn.microsoft.com/en-us/windows/win32/procthread/context-switches" target="_blank" rel="noopener">Microsoft Learn. Context Switches.</a></li>
