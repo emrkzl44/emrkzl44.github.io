@@ -23,7 +23,7 @@ feature_row:
     btn_label: "Open"
     btn_class: "btn--primary"
   - title: '<i class="fas fa-pen-nib"></i> Blog'
-    excerpt: "Notes and thoughts from my journey."
+    excerpt: "New post: Talking to AI — Why the Prompt Matters."
     url: "/blog/"
     btn_label: "Visit"
     btn_class: "btn--primary"
